@@ -1,0 +1,8 @@
+{
+  "experiment_id": "EXP123",
+  "researcher": "Dr. Rao",
+  "measurements": [
+    {"timestamp": "2026-07-18T08:00:00", "pressure": 1.01, "unit": "bar"},
+    {"timestamp": "2026-07-18T09:00:00", "pressure": 1.02, "unit": "bar"}
+  ]
+}

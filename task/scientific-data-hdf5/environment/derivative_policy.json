@@ -1,0 +1,25 @@
+{
+  "schema": {
+    "/experiment/metadata": {
+      "attributes": ["researcher_name", "experiment_id", "timestamp_start", "timestamp_end"]
+    },
+    "/experiment/measurements/temperature": {
+      "datasets": {"values": "float64", "timestamps": "int64"},
+      "unit": "Kelvin"
+    },
+    "/experiment/measurements/pressure": {
+      "datasets": {"values": "float64", "timestamps": "int64"},
+      "unit": "Pascal"
+    },
+    "/experiment/measurements/force": {
+      "datasets": {"values": "float64", "timestamps": "int64"},
+      "unit": "Newton"
+    }
+  },
+  "rules": {
+    "conflict_resolution": "prefer calibrated source, else average duplicates",
+    "sensor_drift": "apply +2C correction to source B",
+    "unit_inference": "dimensional analysis if header ambiguous",
+    "tolerance": "float comparisons atol=1e-6"
+  }
+}
